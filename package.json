@@ -1,5 +1,5 @@
 {
-  "name": "@ifullgaz/bus",
+  "name": "@razgal-services/bus",
   "description": "A simple and lean driver-based service bus implementation",
   "version": "0.9.3",
   "engines": {

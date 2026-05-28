@@ -1,6 +1,6 @@
 services:
-  ifullgaz-bus:
-    image: ifullgaz-bus
+  razgal-services-bus:
+    image: razgal-services-bus
     build:
       context: .
       dockerfile: ./docker/nodejs/Dockerfile

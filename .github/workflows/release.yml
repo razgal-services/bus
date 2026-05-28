@@ -3,7 +3,7 @@ name: release
 on:
   push:
     branches:
-      - ifullgaz-scope
+      - razgal-services-scope
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     # Prevent manual runs from publishing from the wrong branch
-    if: github.ref == 'refs/heads/ifullgaz-scope'
+    if: github.ref == 'refs/heads/razgal-services-scope'
     steps:
       - uses: actions/checkout@v6
 
@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
-          scope: '@ifullgaz'
+          scope: '@razgal-services'
 
       - name: Enable Corepack
         run: corepack enable
