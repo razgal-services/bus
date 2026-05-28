@@ -1,7 +1,7 @@
 {
   "name": "@razgal-services/bus",
   "description": "A simple and lean driver-based service bus implementation",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "engines": {
     "node": ">=20.6"
   },
